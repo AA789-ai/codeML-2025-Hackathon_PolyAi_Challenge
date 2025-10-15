@@ -1,0 +1,9 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints
+
+# Test and train directories
+test/
+train/
+
+# Python cache
+__pycache__/
